@@ -1,0 +1,1 @@
+ice un sistema que intercepta código y lo valida automáticamente. Tiene una clase abstracta que obliga a seguir un proceso, dos interfaces que definen contratos, y implementaciones que revisan complejidad y cobertura. Si el código no pasa, lo rechaza automáticamente."
